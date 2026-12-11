@@ -109,8 +109,14 @@
     return definiteIntegral(list, lo, hi) / (hi - lo);
   }
 
+  function tidy(n) {
+    // keep the written formula readable: six significant figures, no long float tails
+    var r = Number(n.toPrecision(6));
+    return r;
+  }
+
   function toText(list) {
-    var a = coefficients(list), parts = [];
+    var a = coefficients(list).map(tidy), parts = [];
     a.forEach(function (c, i) {
       if (c === 0) return;
       var term = i === 0 ? String(c) : (Math.abs(c) === 1 ? '' : String(Math.abs(c))) + 'x' + (i > 1 ? '^' + i : '');
