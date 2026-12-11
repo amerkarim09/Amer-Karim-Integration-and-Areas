@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-integration",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Integration and areas: antiderivatives of polynomials, definite integrals, the area under a curve, the trapezium and Simpson rules, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
